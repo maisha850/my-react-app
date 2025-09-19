@@ -1,0 +1,18 @@
+.country{
+    border: 2px solid peru;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+.btnStyle{
+    background-color: rgb(12, 157, 17);
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+    color: white;
+    
+
+}
+.countryVisit{
+    background-color: rgb(20, 236, 106);
+}
